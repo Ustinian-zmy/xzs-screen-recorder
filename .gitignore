@@ -1,0 +1,21 @@
+# 构建产物
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# 运行时配置与录制文件
+settings.json
+录像/
+*.mp4
+
+# 其它
+.DS_Store
